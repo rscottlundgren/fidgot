@@ -66,6 +66,11 @@ if command -v eza >/dev/null; then
   alias els='eza --group-directories-first --icons --git --time-style=relative'
 fi
 
+# --- Aliases ------------------------------------------------------------------
+# cls: clear the screen and the scrollback (plain `clear` keeps the scrollback)
+
+alias cls="printf '\e[H\e[2J\e[3J'"
+
 # --- Shell functions ----------------------------------------------------------
 # brew-in, brew-un, brew-up, ...: every functions/*.zsh next to this file.
 # ~/.zshrc links into the repo, so readlink finds the folder. Written in syntax
